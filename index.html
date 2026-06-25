@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium ToDo App</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/4a3b7c2c1d.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+<div class="bg-shapes">
+  <span></span><span></span><span></span><span></span>
+</div>
+
+<header class="navbar">
+  <div class="logo"><i class="fa-solid fa-bolt"></i> TaskFlow</div>
+
+  <input id="search" type="text" placeholder="Search tasks...">
+
+  <div class="nav-actions">
+    <button id="themeToggle"><i class="fa-solid fa-moon"></i></button>
+    <button id="exportBtn"><i class="fa-solid fa-download"></i></button>
+    <label class="importBtn">
+      <i class="fa-solid fa-upload"></i>
+      <input type="file" id="importFile" hidden>
+    </label>
+  </div>
+</header>
+
+<section class="dashboard">
+  <div class="card">Total <span id="total">0</span></div>
+  <div class="card">Completed <span id="completed">0</span></div>
+  <div class="card">Pending <span id="pending">0</span></div>
+  <div class="card">Progress <span id="progress">0%</span></div>
+</section>
+
+<section class="input-section glass">
+  <input id="title" placeholder="Task title">
+  <input id="desc" placeholder="Description">
+  <input type="date" id="date">
+  <input type="time" id="time">
+
+  <select id="priority">
+    <option value="low">Low</option>
+    <option value="medium">Medium</option>
+    <option value="high">High</option>
+  </select>
+
+  <select id="category">
+    <option>Personal</option>
+    <option>Work</option>
+    <option>Study</option>
+    <option>Shopping</option>
+  </select>
+
+  <button id="addBtn">Add Task</button>
+</section>
+
+<section class="tasks">
+  <h2>Tasks</h2>
+  <div id="taskList"></div>
+</section>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

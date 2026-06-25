@@ -1,0 +1,123 @@
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins;}
+body{
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:#fff;
+min-height:100vh;
+overflow-x:hidden;
+}
+
+.bg-shapes span{
+position:absolute;
+width:200px;height:200px;
+background:rgba(255,255,255,0.05);
+border-radius:50%;
+animation:float 10s infinite;
+}
+.bg-shapes span:nth-child(1){top:10%;left:20%;}
+.bg-shapes span:nth-child(2){top:60%;left:70%;}
+.bg-shapes span:nth-child(3){top:40%;left:40%;}
+.bg-shapes span:nth-child(4){top:80%;left:10%;}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-30px);}
+100%{transform:translateY(0);}
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 30px;
+backdrop-filter:blur(15px);
+background:rgba(255,255,255,0.05);
+position:sticky;
+top:0;
+}
+
+.logo{font-size:20px;font-weight:600;}
+
+input,select,button{
+padding:10px;
+border-radius:10px;
+border:none;
+outline:none;
+margin:5px;
+}
+
+button{
+cursor:pointer;
+background:#6366f1;
+color:white;
+transition:0.3s;
+}
+
+button:hover{transform:scale(1.05);}
+
+.dashboard{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+gap:15px;
+padding:20px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+padding:20px;
+border-radius:15px;
+text-align:center;
+}
+
+.glass{
+margin:20px;
+padding:20px;
+background:rgba(255,255,255,0.07);
+backdrop-filter:blur(10px);
+border-radius:15px;
+display:flex;
+flex-wrap:wrap;
+}
+
+.tasks{
+padding:20px;
+}
+
+.task{
+background:rgba(255,255,255,0.08);
+margin:10px 0;
+padding:15px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+transition:0.3s;
+}
+
+.task:hover{transform:translateY(-3px);}
+
+.high{border-left:5px solid red;}
+.medium{border-left:5px solid orange;}
+.low{border-left:5px solid green;}
+
+.completed{text-decoration:line-through;opacity:0.6;}
+
+#toast{
+position:fixed;
+bottom:20px;
+right:20px;
+}
+
+.toast{
+background:#111;
+padding:10px 20px;
+margin-top:10px;
+border-radius:8px;
+animation:fadeIn 0.3s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(10px);}
+to{opacity:1;transform:translateY(0);}
+}
